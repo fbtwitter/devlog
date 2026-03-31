@@ -552,6 +552,13 @@ All AI calls go through `/api/ai/*` routes using `gpt-5-nano`.
 
 Desktop-first layout. On mobile, sidebar collapses into a hamburger drawer.
 
+### Screenshots
+
+Refer to the screenshots below as a base for the dashboard UI. It does not have to be exact. Use it as a reference:
+
+- @context/screenshots/dashboard-ui-main.png
+- @context/screenshots/dashboard-ui-drawer.png
+
 ---
 
 ## Monetization
