@@ -67,7 +67,8 @@ export const mockItems = [
   {
     id: "item-1",
     title: "useDebounce Hook",
-    description: "A custom hook that delays invoking a function until after wait ms",
+    description:
+      "A custom hook that delays invoking a function until after wait ms",
     contentType: "text" as const,
     content: `import { useState, useEffect } from 'react'
 
@@ -90,7 +91,8 @@ export function useDebounce<T>(value: T, delay: number): T {
     title: "Code Review Prompt",
     description: "Review code for bugs, performance issues and best practices",
     contentType: "text" as const,
-    content: "Review the following code for bugs, performance issues, and best practices. Suggest improvements. Focus on: readability, edge cases, time complexity.",
+    content:
+      "Review the following code for bugs, performance issues, and best practices. Suggest improvements. Focus on: readability, edge cases, time complexity.",
     language: null,
     isFavorite: false,
     isPinned: false,
@@ -136,7 +138,8 @@ export function useDebounce<T>(value: T, delay: number): T {
     title: "Neon DB Setup Notes",
     description: "Steps and gotchas for setting up Neon with Drizzle",
     contentType: "text" as const,
-    content: "Use `@neondatabase/serverless` driver. Set `ssl: true` in connection string. Run migrations before app starts.",
+    content:
+      "Use `@neondatabase/serverless` driver. Set `ssl: true` in connection string. Run migrations before app starts.",
     language: null,
     isFavorite: false,
     isPinned: false,

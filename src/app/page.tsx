@@ -1,5 +1,3 @@
 export default function Home() {
-  return (
-    <p>Devlog</p>
-  );
+  return <p>Devlog</p>;
 }
