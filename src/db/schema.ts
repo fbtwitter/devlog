@@ -190,6 +190,14 @@ export const usersRelations = relations(users, ({ many }) => ({
   sessions: many(sessions),
 }));
 
+export const accountsRelations = relations(accounts, ({ one }) => ({
+  user: one(users, { fields: [accounts.userId], references: [users.id] }),
+}));
+
+export const sessionsRelations = relations(sessions, ({ one }) => ({
+  user: one(users, { fields: [sessions.userId], references: [users.id] }),
+}));
+
 export const itemTypesRelations = relations(itemTypes, ({ one, many }) => ({
   user: one(users, { fields: [itemTypes.userId], references: [users.id] }),
   items: many(items),
