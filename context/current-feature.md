@@ -20,3 +20,4 @@
 
 - **2026-03-31** — Initial Next.js and Tailwind CSS setup committed and pushed to origin (`chore: initial nextjs and tailwind setup`)
 - **2026-04-02** — Dashboard UI Phase 1 completed: ShadCN UI init, Button/Input components, /dashboard route with top bar (search + new item button), sidebar and main placeholders, dark mode by default, Inter + JetBrains Mono fonts
+- **2026-04-02** — Dashboard UI Phase 2 completed: Collapsible sidebar with item types (icons, colors, counts, PRO badges), favorite and recent collections, user avatar area, drawer toggle, mobile Sheet drawer

@@ -9,13 +9,13 @@ export const mockUser = {
 };
 
 export const mockItemTypes = [
-  { id: "type-snippet", name: "snippet", icon: "Code", color: "#3b82f6" },
-  { id: "type-prompt", name: "prompt", icon: "Sparkles", color: "#8b5cf6" },
-  { id: "type-command", name: "command", icon: "Terminal", color: "#f97316" },
-  { id: "type-note", name: "note", icon: "StickyNote", color: "#fde047" },
-  { id: "type-link", name: "link", icon: "Link", color: "#10b981" },
-  { id: "type-file", name: "file", icon: "File", color: "#6b7280" },
-  { id: "type-image", name: "image", icon: "Image", color: "#ec4899" },
+  { id: "type-snippet", name: "snippet", icon: "Code", color: "#3b82f6", count: 24 },
+  { id: "type-prompt", name: "prompt", icon: "Sparkles", color: "#8b5cf6", count: 12 },
+  { id: "type-command", name: "command", icon: "Terminal", color: "#f97316", count: 18 },
+  { id: "type-note", name: "note", icon: "StickyNote", color: "#fde047", count: 9 },
+  { id: "type-link", name: "link", icon: "Link", color: "#10b981", count: 31 },
+  { id: "type-file", name: "file", icon: "File", color: "#6b7280", count: 5, isPro: true },
+  { id: "type-image", name: "image", icon: "Image", color: "#ec4899", count: 3, isPro: true },
 ];
 
 export const mockCollections = [

@@ -10,14 +10,14 @@ Read the following to get the full context of the project:
 - @context/coding-standards.md
 - @context/ai-interaction.md
 - @context/current-feature.md
-@AGENTS.md
+  @AGENTS.md
 
 ## Commands
 
 ```bash
-bun dev        # start dev server on localhost:3000
-bun build      # production build
-bun start      # production server
-bun lint       # biome check (lint + format check)
-bun format     # biome format --write (auto-fix formatting)
+bun run dev        # start dev server on localhost:3000
+bun run build      # production build
+bun run start      # production server
+bun run lint       # biome check (lint + format check)
+bun run format     # biome format --write (auto-fix formatting)
 ```
